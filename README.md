@@ -4,6 +4,16 @@ Thematic classification of Arabic books collected from [safahat.org](https://www
 
 NLP mini-project, Master 2 HPC (USTHB, 2026/2027). It reproduces and extends the study by Sabri, El Beggar and Kissi (2022), *Comparative study of Arabic text classification using feature vectorization methods* (Procedia Computer Science, vol. 198, pp. 269-275, [doi:10.1016/j.procs.2021.12.239](https://doi.org/10.1016/j.procs.2021.12.239)).
 
+> **Live demo:** [Open the Streamlit application](https://arabic-book-text-classification.streamlit.app/)
+
+## Screenshots
+
+![Home](docs/dashboard_accueil.png)
+
+![Results](docs/results.png)
+
+![Comparison](docs/comparison.png)
+
 ## Overview
 
 Each of the four parts is a self-contained pipeline (scraping → preprocessing → vectorization → evaluation) on its **own pair of themes**, with 50 books per part (25 per theme, 34 train / 16 test, seed 42). The five classifiers are SVM, Decision Tree, Random Forest, KNN and Logistic Regression.
@@ -47,7 +57,7 @@ Plus `interface/`, a Streamlit dashboard that reads the results of the four part
     └── oov_snapshots/          # small OOV statistics read by the dashboard
 ```
 
-## Installation
+## Installation (full project: pipelines + dashboard)
 
 Python 3 (tested with 3.12).
 
@@ -61,7 +71,10 @@ The NLTK Arabic stop-words list is downloaded automatically on the first preproc
 
 ## Running the dashboard
 
+The repository already contains the saved results, so no pipeline has to be run first:
+
 ```bash
+pip install -r interface/requirements.txt      # dashboard only (light)
 streamlit run interface/app.py
 ```
 
