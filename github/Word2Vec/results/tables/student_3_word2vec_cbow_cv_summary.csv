@@ -1,0 +1,6 @@
+model,n_folds,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,train_time_s_mean
+SVM,5,0.9714,0.0639,1.0,0.0,0.95,0.1118,0.9714,0.0639,0.0017
+Decision Tree,5,0.8571,0.1429,0.8933,0.1535,0.8333,0.2357,0.8444,0.1685,0.0011
+Random Forest,5,0.9429,0.0782,0.95,0.1118,0.95,0.1118,0.9429,0.0782,0.2233
+KNN,5,0.8857,0.1195,0.8833,0.1624,0.95,0.1118,0.9029,0.0917,0.0004
+Logistic Regression,5,0.9714,0.0639,1.0,0.0,0.95,0.1118,0.9714,0.0639,0.0027

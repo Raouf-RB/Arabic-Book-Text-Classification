@@ -1,0 +1,11 @@
+representation,classifier,accuracy,precision,recall,f1,average,positive_class,labels,confusion,n_train,n_test,n_features,cv_accuracy_mean,cv_accuracy_std
+fasttext,SVM,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,200,,
+fasttext,Decision Tree,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,200,,
+fasttext,Random Forest,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,200,,
+fasttext,KNN,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,200,,
+fasttext,Logistic Regression,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,200,,
+hybrid,SVM,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,5200,,
+hybrid,Decision Tree,0.875,0.875,0.875,0.875,weighted,,economie|science_fiction,"[[7, 1], [1, 7]]",34,16,5200,,
+hybrid,Random Forest,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,5200,,
+hybrid,KNN,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,5200,,
+hybrid,Logistic Regression,1.0,1.0,1.0,1.0,weighted,,economie|science_fiction,"[[8, 0], [0, 8]]",34,16,5200,,

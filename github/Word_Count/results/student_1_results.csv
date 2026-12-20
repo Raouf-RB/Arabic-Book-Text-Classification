@@ -1,0 +1,6 @@
+representation,classifier,accuracy,precision,recall,f1,average,positive_class,labels,confusion,n_train,n_test,n_features,cv_accuracy_mean,cv_accuracy_std
+wordcount,SVM,0.75,0.7,0.875,0.7778,binary,novels,detective_fiction|novels,"[[5, 3], [1, 7]]",34,16,117535,0.5857,0.1143
+wordcount,Decision Tree,0.6875,0.6667,0.75,0.7059,binary,novels,detective_fiction|novels,"[[5, 3], [2, 6]]",34,16,117535,0.6571,0.1938
+wordcount,Random Forest,0.625,0.6667,0.5,0.5714,binary,novels,detective_fiction|novels,"[[6, 2], [4, 4]]",34,16,117535,0.8,0.1457
+wordcount,KNN,0.5625,0.5556,0.625,0.5882,binary,novels,detective_fiction|novels,"[[4, 4], [3, 5]]",34,16,117535,0.7381,0.1869
+wordcount,Logistic Regression,0.9375,0.8889,1.0,0.9412,binary,novels,detective_fiction|novels,"[[7, 1], [0, 8]]",34,16,117535,0.8857,0.1069

@@ -1,0 +1,8 @@
+{
+ "vocabulary_size": 151651,
+ "oov_token_rate": 0.09004769563851044,
+ "oov_doc_mean": 0.08137481393218116,
+ "oov_tokens": 77652,
+ "test_tokens": 862343,
+ "n_test_docs": 16
+}

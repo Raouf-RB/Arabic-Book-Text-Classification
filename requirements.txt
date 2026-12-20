@@ -1,0 +1,29 @@
+# Arabic Book Text Classification: single requirements file for the whole repo
+# (4 method pipelines + Streamlit dashboard). Tested with Python 3.12.
+#
+#   python -m venv .venv
+#   source .venv/bin/activate          # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+
+# --- Scraping (safahat.org) ---
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# --- Arabic preprocessing ---
+nltk>=3.8            # stopwords corpus is downloaded on first run (needs internet once)
+
+# --- Numerical / ML ---
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+gensim>=4.4.0        # Word2Vec (Student 3) and FastText (Student 4)
+
+# --- Plots ---
+matplotlib>=3.7
+seaborn>=0.12        # used by Hybride/src/evaluation/charts.py
+
+# --- Dashboard (interface/) ---
+streamlit>=1.32
+plotly>=5.18

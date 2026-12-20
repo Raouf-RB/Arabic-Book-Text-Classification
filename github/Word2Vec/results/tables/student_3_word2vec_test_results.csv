@@ -1,0 +1,6 @@
+model,representation,student_id,positive_class,accuracy,precision,recall,f1,train_time_s,predict_time_s,n_train,n_test,n_features,vocabulary_size,test_oov_rate_mean
+SVM,word2vec,student_3,politique,0.8125,0.7778,0.875,0.8235,0.002,0.0365,34,16,100,170679,0.0566
+Decision Tree,word2vec,student_3,politique,0.75,0.6667,1.0,0.8,0.0029,0.0006,34,16,100,170679,0.0566
+Random Forest,word2vec,student_3,politique,0.8125,0.7778,0.875,0.8235,0.193,0.0125,34,16,100,170679,0.0566
+KNN,word2vec,student_3,politique,0.8125,0.7778,0.875,0.8235,0.0005,0.0368,34,16,100,170679,0.0566
+Logistic Regression,word2vec,student_3,politique,0.8125,0.7778,0.875,0.8235,0.0531,0.0003,34,16,100,170679,0.0566

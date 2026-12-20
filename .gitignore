@@ -1,0 +1,34 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Logs ----------
+*.log
+
+# ---------- Dashboard cache (regenerated automatically) ----------
+interface/cache/
+
+# ---------- Book texts (Safahat/Hindawi: no redistribution, see README) ----------
+# Raw and tokenised corpora are NOT versioned. Regenerate them with the scrapers.
+github/*/data/raw/
+github/*/data/processed/*.jsonl
+
+# ---------- Large generated artifacts (regenerable) ----------
+github/TF-IDF/data/processed/tfidf/
+github/Word2Vec/data/processed/word2vec/*
+github/Word2Vec/data/processed/word2vec_cbow/*
+# ...but keep the tiny OOV statistics the dashboard reads:
+!github/Word2Vec/data/processed/word2vec/config_and_oov.json
+!github/Word2Vec/data/processed/word2vec_cbow/config_and_oov.json
+
+# NOTE: results/ folders, Hybride/data/vectorized/ (< 1 MB) and
+# interface/oov_snapshots/ ARE versioned on purpose.

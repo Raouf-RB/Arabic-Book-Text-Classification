@@ -1,0 +1,18 @@
+{
+  "representation": "Word2Vec mean pooling",
+  "architecture": "skipgram",
+  "vector_size": 100,
+  "window": 5,
+  "min_count": 1,
+  "sg": 1,
+  "epochs": 30,
+  "seed": 42,
+  "normalization": "L2",
+  "train_oov_rate_mean": 0.0,
+  "test_oov_rate_mean": 0.05664163371479396,
+  "train_oov_tokens": 0,
+  "test_oov_tokens": 40939,
+  "train_total_tokens": 1650486,
+  "test_total_tokens": 709444,
+  "vocabulary_size": 170679
+}
